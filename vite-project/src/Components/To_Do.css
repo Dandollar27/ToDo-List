@@ -1,0 +1,100 @@
+.parent_count{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: royalblue;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  
+  .parent{
+    background: white;
+    padding: 30px;
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px gray;
+  }
+  
+  .input{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .input input{
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid lightgray;
+    font-size: 16px;
+    outline: none;
+  }
+  
+  .input input:focus{
+    border-color: blue;
+  }
+  
+  .btn-add{
+    padding: 12px;
+    border: none;
+    background: dodgerblue;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+  .btn-add:hover{
+    background: blue;
+  }
+  
+  
+  .list-container{
+    margin-top: 10px;
+    height: 200px;
+    overflow-y: auto;
+  }
+  
+  
+  .list-container ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .list-container li{
+    background: whitesmoke;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+  }
+  
+  .list-container p{
+    text-align: center;
+    color: gray;
+  }
+
+  .todo_All{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  justify-content:end;
+  align-items: end;
+
+
+  }
+  .delete_btn{
+    background-color:red;
+    display: flex;
+    justify-content:space-around;
+    align-content: end;
+
+  }
+  .edit_btn{
+    display: flex;
+    justify-content:space-around;
+    align-content: end;
+    background-color:yellow ;
+  }
+  .save_btn{
+    background-color:green ;
+  }
